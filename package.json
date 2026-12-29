@@ -1,0 +1,10 @@
+{
+  "name": "us-breach-notification-reference-explorer",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Searchable sample risk register with scoring, remediation filtering, import, and CSV export.",
+  "scripts": {
+    "test": "node --test tests/smoke.test.cjs"
+  },
+  "license": "MIT"
+}
